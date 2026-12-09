@@ -3,6 +3,9 @@ from collections import Counter
 from pathlib import Path
 from statistics import median
 from time import perf_counter
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
 
 K = 500
 
@@ -98,9 +101,6 @@ def save(out, name, headers, rows):
 
 
 def experiments(out):
-    import matplotlib
-    matplotlib.use('Agg')
-    import matplotlib.pyplot as plt
     out.mkdir(parents=True,exist_ok=True)
     full=[count_naive,count_fastpow,count_iter]
     sp=[count_sp_naive,count_sp_fastpow,count_sp_iter]
