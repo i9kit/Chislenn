@@ -1,0 +1,4 @@
+﻿species,n,count_le_4,share_le_4,median,F_at_median
+setosa,50,50,1.0,1.5,0.74
+versicolor,50,16,0.32,4.35,0.5
+virginica,50,0,0.0,5.55,0.5
